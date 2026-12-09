@@ -791,3 +791,5 @@
 	lang[LANG_COMMON_DEFAULTSQUADLOGNAME_PVP] = "PvP";
 	lang[LANG_COMMON_VISIBILITYSPLIT_HIDEIFOTHERSSPEC] = "hide if other windows have specialization set";
 	lang[LANG_COMMON_VISIBILITYSPLIT_HIDEIFOTHERSCHAR] = "hide if other windows have character set";
+	lang[LANG_COMMON_NOASYNCLOAD] = "don't load extensions async";
+	lang[LANG_COMMON_NOASYNCLOAD_TOOLTIP] = "May significantly increase load time";
